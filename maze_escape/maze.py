@@ -21,3 +21,5 @@ class Maze:
     def passable(self, cell: Cell) -> bool:
         return self.in_bounds(cell) and cell not in self.walls
 # Исправления
+
+# Комментарий к структуре лабиринта
