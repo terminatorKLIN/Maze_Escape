@@ -192,3 +192,5 @@ def _reconstruct_path(
     path.reverse()
     return path
 # Улучшения алгоритма
+
+# Комментарий к алгоритму генерации и поиска
