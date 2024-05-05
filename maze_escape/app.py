@@ -442,3 +442,5 @@ class Game:
         x, y = cell
         return x * TILE + TILE // 2, HUD_HEIGHT + y * TILE + TILE // 2
 # Улучшен интерфейс
+
+# Улучшена читаемость игрового цикла
