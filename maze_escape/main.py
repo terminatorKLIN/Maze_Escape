@@ -28,3 +28,5 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
 
     return run_game()
 # Main
+
+# Точка входа программы
