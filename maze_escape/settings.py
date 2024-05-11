@@ -15,3 +15,5 @@ ESCAPE_BLINK_RANGE = 6
 ESCAPE_COOLDOWN = 5.0
 HUNTER_STUN_AFTER_BLINK = 1.1
 # Конфиг
+
+# Базовые игровые настройки
