@@ -30,3 +30,5 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
 # Main
 
 # Точка входа программы
+
+# Управление аргументами командной строки
